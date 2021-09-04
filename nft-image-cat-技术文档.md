@@ -42,7 +42,7 @@ new_image ["Mouth"] = random.choices(mouth, mouth_weights)[0]
 ```
 ${tokenId}_metadata.json
 {
-    "image": "Weird_Whales_1.png",
+    "image": "img.png",
     "tokenId": 1,
     "name": "Weird Whales 1",
     "attributes": [
