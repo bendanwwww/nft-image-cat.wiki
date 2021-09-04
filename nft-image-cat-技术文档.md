@@ -99,15 +99,15 @@ rgb_im.save("./images/" + file_name)
 > > ### 1. 创建虚拟货币交易账号<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;打开chrome插件商店 https://chrome.google.com/webstore/search/metamask?hl=zh<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;搜索metamask下载, 并按步骤创建账户, 通过此平台可购买ETH<br/>
-<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/WX20210904-222237%402x.png" width="500">
-<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/WX20210904-222821%402x.png" width="500">
+<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/WX20210904-222237%402x.png" width="430">
+<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/WX20210904-222821%402x.png" width="430">
 > > ### 2. 发布nft<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;网站: https://opensea.io/assets<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;可以在此网站上传图片并售卖(需支付一次性gas fee)<br/>
-<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/WX20210904-223438%402x.png" width="500">
-<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/WX20210904-223507%402x.png" width="500">
-<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/WX20210904-223539%402x.png" width="500">
-<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/WX20210904-223554%402x.png" width="500">
+<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/WX20210904-223438%402x.png" width="430">
+<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/WX20210904-223507%402x.png" width="430">
+<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/WX20210904-223539%402x.png" width="430">
+<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/WX20210904-223554%402x.png" width="430">
 
 
     
