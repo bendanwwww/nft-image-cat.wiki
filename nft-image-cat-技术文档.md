@@ -1,7 +1,4 @@
 # 一、可行性分析
-# 二、整体流程
-# 三、详细设计
-* ##  cat image 组件组成
 > > ### 1. 分析benyaminahmed的鲸鱼组成<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;一个鲸鱼最多由5部分组成:背景、身体、眼睛、帽子、嘴巴。<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;五个组件分别对应ps的五个图层, 每个图层的位置固定, 将图层随机组合在一起即拼成一个完整的图片。<br/>
@@ -105,11 +102,15 @@ rgb_im = com4.convert('RGB')
 file_name = "img.png"
 rgb_im.save("./images/" + file_name)
 ```
-> > ### 3. cat image 原画<br/>
+# 二、整体流程
+# 三、详细设计
+* ##  cat image 组件组成
+> > ### 1. cat image 原画<br/>
 **TODO**
-> > ### 4. cat image 组件<br/>
+> > ### 2. cat image 组件<br/>
 **TODO**
 * ##  cat image 组件拼装流程
+**TODO**
 * ##  发布nft流程
 > > ### 1. 创建虚拟货币交易账号<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;打开chrome插件商店 https://chrome.google.com/webstore/search/metamask?hl=zh<br/>
