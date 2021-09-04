@@ -3,6 +3,36 @@
 # 三、详细设计
 * ##  cat image 组件组成
 > > ### 1. 分析benyaminahmed的鲸鱼组成<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;一个鲸鱼最多由5部分组成:背景、身体、眼睛、帽子、嘴巴。<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;五个组件分别对应ps的五个图层, 每个图层的位置固定, 将图层随机组合在一起即拼成一个完整的图片。<br/>
+![](https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/1.png)<br/>
+![](https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/2.png)<br/>
+![](https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/3.png)<br/>
+![](https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/4.png)<br/>
+![](https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/5.png)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;`"attributes": [
+        {
+            "trait_type": "Background",
+            "value": "Yellow"
+        },
+        {
+            "trait_type": "Base",
+            "value": "Zombie"
+        },
+        {
+            "trait_type": "Eye Accessory",
+            "value": "Clown Eyes Green"
+        },
+        {
+            "trait_type": "Headgear",
+            "value": "Beanie"
+        },
+        {
+            "trait_type": "Mouth Accessory",
+            "value": "Cigarette"
+        }
+    ]`
+
 > > ### 2. cat image 组件<br/>
 * ##  cat image 组件拼装流程
 * ##  发布nft流程
