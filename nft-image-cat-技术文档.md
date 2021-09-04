@@ -44,23 +44,67 @@ background = ["Blue", "Orange", "Purple", "Red", "Yellow"]
 background_weights = [30, 40, 15, 5, 10]
 
 Base = ["Normal", "Zombie", "Ape"] 
-Base_weights = [30, 50, 20]
+base_weights = [30, 50, 20]
 
 Eye = ["Eye Mask", "Green Eye Shadow", "Purple Eye Shadow", "Eye Mask", "Clown Eyes Green"] 
-Eye_weights = [20, 25, 20, 10, 25]
+eye_weights = [20, 25, 20, 10, 25]
 
 Headgear = ["Cap Forward", "Beanie", "APilot Helmete", "Do Rag"] 
-Headgear_weights = [30, 30, 20, 20]
+headgear_weights = [30, 30, 20, 20]
 
 Mouth = ["Cigarette", "Vape", "Cigarette", "Pipe", "Fez"] 
-Mouth_weights = [20, 20, 20, 20, 20]
+mouth_weights = [20, 20, 20, 20, 20]
 ```
 &nbsp;&nbsp;&nbsp;&nbsp;2) 根据组件概率随机各部分组件<br/>
 ```
+new_image = {}
 
+new_image ["Background"] = random.choices(background, background_weights)[0]
+new_image ["Base"] = random.choices(base, base_weights)[0]
+new_image ["Eye"] = random.choices(eye, eye_weights)[0]
+new_image ["Headgear"] = random.choices(headgear, headgear_weights)[0]
+new_image ["Mouth"] = random.choices(mouth, mouth_weights)[0]
 ```
-&nbsp;&nbsp;&nbsp;&nbsp;3) 生成 组件配置的metadata 和 图片唯一id<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;3) 生成 组件配置的metadata 和 图片唯一id(单调递增id)<br/>
+```
+${tokenId}_metadata.json
+{
+    "image": "ADD_IMAGES_BASE_URI_HERE1.png",
+    "tokenId": 1,
+    "name": "ADD_PROJECT_NAME_HERE 1",
+    "attributes": [
+        {
+            "trait_type": "Background",
+            "value": "Yellow"
+        },
+        {
+            "trait_type": "Circle",
+            "value": "Orange"
+        },
+        {
+            "trait_type": "Square",
+            "value": "Blue"
+        }
+    ]
+}
+```
 &nbsp;&nbsp;&nbsp;&nbsp;4) 组装图片<br/>
+```
+im1 = Image.open(f'./trait-layers/backgrounds/{background_files[item["Background"]]}.jpg').convert('RGBA')
+im2 = Image.open(f'./trait-layers/base/{base_files[item["Base"]]}.png').convert('RGBA')
+im3 = Image.open(f'./trait-layers/eye/{eye_files[item["Eye"]]}.png').convert('RGBA')
+im4 = Image.open(f'./trait-layers/headgear/{headgear_files[item["Headgear"]]}.png').convert('RGBA')
+im5 = Image.open(f'./trait-layers/mouth/{mouth_files[item["Mouth"]]}.png').convert('RGBA')
+
+com1 = Image.alpha_composite(im1, im2)
+com2 = Image.alpha_composite(com1, im3)
+com3 = Image.alpha_composite(com2, im4)
+com4 = Image.alpha_composite(com3, im5)
+
+rgb_im = com4.convert('RGB')
+file_name = "img.png"
+rgb_im.save("./images/" + file_name)
+```
 > > ### 3. cat image 原画<br/>
 **TODO**
 > > ### 4. cat image 组件<br/>
