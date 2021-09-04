@@ -10,30 +10,6 @@
 <img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/5.png" width="430">
 <img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/6.png" width="430">
 <br/>
-```
-"attributes": [
-    {
-        "trait_type": "Background",
-        "value": "Yellow"
-    },
-    {
-        "trait_type": "Base",
-        "value": "Zombie"
-    },
-    {
-        "trait_type": "Eye Accessory",
-        "value": "Clown Eyes Green"
-    },
-    {
-        "trait_type": "Headgear",
-        "value": "Beanie"
-    },
-    {
-        "trait_type": "Mouth Accessory",
-        "value": "Cigarette"
-    }
-]
-```
 > > ### 2. 分析benyaminahmed的鲸鱼组件拼装流程<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;1) 为每个组件设置随机概率 每一项概率和为100<br/>
 ```
@@ -66,21 +42,29 @@ new_image ["Mouth"] = random.choices(mouth, mouth_weights)[0]
 ```
 ${tokenId}_metadata.json
 {
-    "image": "ADD_IMAGES_BASE_URI_HERE1.png",
+    "image": "Weird_Whales_1.png",
     "tokenId": 1,
-    "name": "ADD_PROJECT_NAME_HERE 1",
+    "name": "Weird Whales 1",
     "attributes": [
         {
             "trait_type": "Background",
             "value": "Yellow"
         },
         {
-            "trait_type": "Circle",
-            "value": "Orange"
+            "trait_type": "Base",
+            "value": "Zombie"
         },
         {
-            "trait_type": "Square",
-            "value": "Blue"
+            "trait_type": "Eye Accessory",
+            "value": "Clown Eyes Green"
+        },
+        {
+            "trait_type": "Headgear",
+            "value": "Beanie"
+        },
+        {
+            "trait_type": "Mouth Accessory",
+            "value": "Cigarette"
         }
     ]
 }
