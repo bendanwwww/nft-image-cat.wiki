@@ -3,12 +3,12 @@
 &nbsp;&nbsp;&nbsp;&nbsp;一个鲸鱼最多由5部分组成:背景、身体、眼睛、帽子、嘴巴。<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;五个组件分别对应ps的五个图层, 每个图层的位置固定, 将图层随机组合在一起即拼成一个完整的图片。<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;鲸鱼组件psd: https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/whales.psd <br/>
-<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/1.png" width="450">
-<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/2.png" width="450">
-<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/3.png" width="450">
-<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/4.png" width="450">
-<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/5.png" width="450">
-<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/6.png" width="450">
+<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/1.png" width="430">
+<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/2.png" width="430">
+<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/3.png" width="430">
+<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/4.png" width="430">
+<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/5.png" width="430">
+<img src="https://github.com/bendanwwww/nft-image-cat/blob/main/wiki/6.png" width="430">
 <br/>
 ```
 "attributes": [
