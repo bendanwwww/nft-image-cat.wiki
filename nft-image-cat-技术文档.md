@@ -95,7 +95,8 @@ rgb_im.save("./images/" + file_name)
 **TODO**
 * ##  cat image 组件拼装流程
 > > ### 1. 脚本提供的功能与使用方式<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;提供默认/自定义的图片文件位置、组装图片种类、组装图片数量功能, 通过命令行参数执行。
+&nbsp;&nbsp;&nbsp;&nbsp;提供默认/自定义的图片文件位置、组装图片种类、组装图片数量功能, 通过命令行参数执行。<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;例如: python img_handler.py -p /Users/img -t background, headgear -n 100
 | 命令行参数  | 参数含义 |  参数实例 |
 | ------------- | ------------- | ------------- |
 | -p, --path  | 图片目录 不传默认为当前目录  | -p /Users/lsy/person/img  |
