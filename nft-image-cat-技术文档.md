@@ -94,7 +94,14 @@ rgb_im.save("./images/" + file_name)
 > > ### 2. cat image 组件<br/>
 **TODO**
 * ##  cat image 组件拼装流程
-**TODO**
+> > ### 1. 脚本提供的功能与使用方式<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;提供默认/自定义的图片文件位置、组装图片种类、组装图片数量功能, 通过命令行参数执行。
+| 命令行参数  | 参数含义 |  参数实例 |
+| ------------- | ------------- | ------------- |
+| -p, --path  | 图片目录 不传默认为当前目录  | -p /Users/lsy/person/img  |
+| -t, --type  | 需要组装的图片种类, 多个类型逗号隔开, 图层顺序以传入顺序为准, 传入种类需和图片目录下组件文件夹名一致 不传默认组装图片目录下所有图片种类  | -t background, headgear  |
+| -c, --component  | 指定图片拼装, 多张图片逗号隔开, 图层顺序以传入顺序为准, 传入图片需和图片文件名一致 不传默认随机组装图片种类下的图片  | -c background01.png, headgear01.png  |
+| -n, --number  | 组装图片数量, 当未指定图片拼装时起效  | -n 100  |
 * ##  发布nft流程
 > > ### 1. 创建虚拟货币交易账号<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;打开chrome插件商店 https://chrome.google.com/webstore/search/metamask?hl=zh<br/>
