@@ -96,6 +96,10 @@ rgb_im.save("./images/" + file_name)
 * ##  cat image 组件拼装流程
 > > ### 1. 脚本提供的功能与使用方式<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;提供默认/自定义的组件文件位置、组装组件种类、组装组件数量功能, 通过命令行参数执行。<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;运行脚本之前请先安装PIL模块
+```
+pip install Pillow
+```
 &nbsp;&nbsp;&nbsp;&nbsp;例如: python img_handler.py -p /Users/img -t background,headgear -n 100
 | 命令行参数  | 参数含义 |  参数实例 |
 | ------------- | ------------- | ------------- |
